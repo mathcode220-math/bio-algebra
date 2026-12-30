@@ -1,0 +1,8 @@
+mod FOLD is
+  sorts Chain .
+  ops a b c : -> Chain .
+  op __ : Chain Chain -> Chain [assoc] .
+  rl a b => b a .
+  rl b c => c b .
+endm
+search in FOLD : a b c =>* X:Chain .

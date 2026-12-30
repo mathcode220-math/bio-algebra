@@ -1,0 +1,8 @@
+mod COMPETE is
+  sort Soup .
+  ops A B C D none : -> Soup .
+  op _+_ : Soup Soup -> Soup [assoc comm id: none] .
+  rl A + B => C .
+  rl A + C => D .
+endm
+search in COMPETE : A + A + B =>* S:Soup .
