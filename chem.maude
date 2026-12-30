@@ -1,0 +1,7 @@
+mod CHEM is
+  sort Soup .
+  ops H O W none : -> Soup .
+  op _+_ : Soup Soup -> Soup [assoc comm id: none] .
+  rl H + H + O => W .
+endm
+search in CHEM : H + H + H + H + O + O =>* S:Soup .
