@@ -4,7 +4,7 @@ N=5
 def neighbors(i,j):
  return [(i+di,j+dj) for di,dj in [(1,0),(-1,0),(0,1),(0,-1)] if 0<=i+di<N and 0<=j+dj<N]
 def grow(grid):
- # خانة فارغة تنضم إن كان لها جاران ممتلئان على الأقل
+ # خانة فارغة تنضم إن كان لها جار ممتلئ واحد على الأقل
  new=[row[:] for row in grid];changed=False
  for i in range(N):
   for j in range(N):
