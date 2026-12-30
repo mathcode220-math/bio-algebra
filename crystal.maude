@@ -1,0 +1,8 @@
+mod CRYSTAL is
+  sort Grid .
+  ops a b : -> Grid .
+  op _|_ : Grid Grid -> Grid [assoc] .
+  rl a | b | a => a | a | a .
+  rl b | a | b => b | b | b .
+endm
+search in CRYSTAL : a | b | a | b | a =>* X:Grid .
